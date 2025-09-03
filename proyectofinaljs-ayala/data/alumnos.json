@@ -1,0 +1,5 @@
+[
+  {"id":101,"nombre":"María Gómez","edad":17,"curso":"1ºA","estado":"Regular","email":"maria.gomez@example.com"},
+  {"id":102,"nombre":"Juan Pérez","edad":18,"curso":"2ºB","estado":"Regular","email":"juan.perez@example.com"},
+  {"id":103,"nombre":"Lucía Fernández","edad":16,"curso":"1ºA","estado":"Libre","email":"lucia.f@example.com"}
+]

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Registro de Alumnos | Proyecto Final</title>
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Librerías externas -->
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+</head>
+<body>
+  <header class="header">
+    <h1>Registro de Alumnos</h1>
+
+    <div class="controls" role="region" aria-label="Controles">
+      <input id="searchInput" type="search" placeholder="Buscar por nombre, id o email..." aria-label="Buscar alumnos" />
+      <select id="courseFilter" aria-label="Filtrar por curso">
+        <option value="">Todos los cursos</option>
+      </select>
+
+      <!-- Botones principales -->
+      <button id="newStudentBtn" class="btn btn-primary" type="button" value="+Nuevo">+ Nuevo alumno</button>
+      <button id="exportBtn" class="btn btn-ghost" type="button" value="export">Guardar Datos</button>
+      <button id="importBtn" class="btn btn-ghost" type="button" value="import">Cargar Datos</button>
+      <button id="clearStorageBtn" class="btn btn-ghost" type="button" value="clear">Borrar Todo</button>
+
+      <!-- input oculto para importar archivos -->
+      <input id="fileInput" type="file" accept="application/json" style="display:none" />
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="table-wrap" aria-live="polite">
+      <table id="studentsTable" class="table" aria-describedby="emptyState">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Nombre</th>
+            <th>Edad</th>
+            <th>Curso</th>
+            <th>Estado</th>
+            <th>Email</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody><!-- generado desde JS --></tbody>
+      </table>
+    </section>
+
+    <section id="emptyState" class="empty">Cargando alumnos...</section>
+  </main>
+
+  <footer class="footer">
+    <small>Proyecto Final — Simulador de Registro de Alumnos</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
